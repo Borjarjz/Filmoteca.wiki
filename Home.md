@@ -18,6 +18,8 @@ En el menú ademas de las opciones acerca de y idioma tenemos una opcion extra q
 ## 4.Visor
 Al abrirse esta activity se instancia la BBDD y se hace una query que busca en la BBDD el objeto con "Titulo" igual al que se le ha pasado a través de un Intent a esta nueva activity desde la anterior. En la query se rescata la informacion de todos los atributos hijos de ese objeto (Titulo, Genero, Sinopsis, Director y el booleano si esta vista o no). En la activity tenemos un TextView para cada atributo que mostrará esos datos.
 
+Además el Activity visor tiene implementado otro layout diferente si se gira el dispositivo en modo apaisado.
+
 ## 5.Editor
 Al igual que la activity anterior se instancia la BBDD y se hace una query que busca en la BBDD el objeto con "Titulo" igual al que se le ha pasado a través de un Intent a esta nueva activity desde la anterior. En la query se rescata la informacion de todos los atributos hijos de ese objeto (Titulo, Genero, Sinopsis, Director y el booleano si esta vista o no). Pero esta vez tenemos un EditText y un checkbox para el boolean para cada atributo que se mostrará  y podremos editar. Tenemos un botón que al pulsarlo recogerá la información de estos EditText y sobreescribirá los atributos de ese objeto.
 
